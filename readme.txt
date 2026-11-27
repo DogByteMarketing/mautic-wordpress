@@ -6,7 +6,7 @@ Description: This plugin will allow you to add Mautic (Free Open Source Marketin
 
 Stable tag: 2.6.0
 Requires at least: 4.6
-Tested up to: 7.1
+Tested up to: 7.2
 Author URI: http://mautic.org
 Text Domain: wp-mautic
 License: GPLv2 or later
