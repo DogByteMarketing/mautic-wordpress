@@ -70,7 +70,9 @@ class Admin {
               <li>
                 <span class="wpmautic-shortcodes__label"><?php esc_html_e( 'Mautic Form Embed:', 'wp-mautic' ); ?></span>
                 <code>[mautic type="form" id="1"]</code>
+                <?php if ( function_exists( 'register_block_type' ) ) : ?>
                 <p class="wpmautic-shortcodes__help"><?php esc_html_e( 'You can also insert a form with the Mautic Form Gutenberg block or the Elementor widget.', 'wp-mautic' ); ?></p>
+                <?php endif; ?>
               </li>
               <li>
                 <span class="wpmautic-shortcodes__label"><?php esc_html_e( 'Mautic Dynamic Content:', 'wp-mautic' ); ?></span>
@@ -98,7 +100,7 @@ class Admin {
               </li>
               <li>
                 <a href="https://mautic.org" target="_blank" rel="noopener noreferrer">
-                  <span class="dashicons dashicons-admin-site-alt3" aria-hidden="true"></span>
+                  <span class="dashicons dashicons-admin-site" aria-hidden="true"></span>
                   <span><?php esc_html_e( 'Mautic project', 'wp-mautic' ); ?></span>
                   <span class="dashicons dashicons-external" aria-hidden="true"></span>
                 </a>
